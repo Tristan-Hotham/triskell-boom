@@ -13,3 +13,11 @@ Credit The Portable Antiquities Scheme/The Trustees of the British Museum. The S
 The [general terms](https://finds.org.uk/terms-of-service) distinguish catalogue data from photographs and restrict automated collection and mining, subject to applicable law. Check the permitted access method before repeating the analysis. The [higher-level account terms](https://finds.org.uk/terms-of-service-for-higher-level-access-accounts) require permission for each publication using data obtained on those terms.
 
 The saved summaries do not establish the account tier or the exact terms in force at extraction. The current terms provide a reference for reuse. They cannot establish retrospective permission for an export.
+
+## Checking the two summaries
+
+The [public keyword search](https://finds.org.uk/pas/recorded-find/search?q=triskele) was visited on 23 October 2026. A search page alone cannot establish the account tier or the extraction method. The archived extract_data.py reads embedded summaries from the study page. It does not retrieve PAS records.
+
+The regional table totals 438, of which eight are withheld and 430 appear in the chart. The 136 grouped rows labelled find in atlas_points.csv represent 424 finds across 66 named areas. Their coordinates are positions on the illustration. They cannot identify findspots. The remaining difference of six cannot be explained from the grouped data. Use the regional table for regional totals. Do not combine the counts or infer individual identities from them.
+
+For a new edition record the access route, terms, date, query and account tier before collecting data. Where higher-level conditions apply, establish publication permission first. Keep original exports, precise locations, photographs and descriptions out of the public package.
